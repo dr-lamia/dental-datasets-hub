@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:55:43Z",
+  "updated_at": "2026-12-16T16:43:23Z",
   "sources": [
     "Zenodo",
     "Figshare",
@@ -12,14 +12,14 @@
       "query_count": 10,
       "successful_queries": 10,
       "failed_queries": 0,
-      "retrieved_candidate_matches": 22
+      "retrieved_candidate_matches": 25
     },
     {
       "source": "Figshare",
       "query_count": 10,
       "successful_queries": 10,
       "failed_queries": 0,
-      "retrieved_candidate_matches": 30
+      "retrieved_candidate_matches": 31
     },
     {
       "source": "Hugging Face",
@@ -31,12 +31,124 @@
     {
       "source": "Europe PMC",
       "query_count": 10,
-      "successful_queries": 5,
-      "failed_queries": 5,
-      "retrieved_candidate_matches": 9
+      "successful_queries": 3,
+      "failed_queries": 7,
+      "retrieved_candidate_matches": 4
     }
   ],
   "records": [
+    {
+      "id": "zenodo-10-5281-zenodo-25291402",
+      "title": "EARLY PROSTHETIC LOADING OF CALCIUM-INCORPORATED NANOSTRUCTURED (XPEED) VERSUS SANDBLASTED ACID-ETCHED (SLA) DENTAL IMPLANTS WITHIN A BONE QUALITY–ADAPTED PROTOCOL FOR THE PREVENTION OF PERI-IMPLANT DISEASE: A COMPARATIV",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25291402",
+      "doi": "10.5281/zenodo.25291402",
+      "date": "2026-12-16",
+      "description": "Background. Bioactive implant surfaces may allow earlier prosthetic loading, but shorter protocols must not raise the risk of peri-implant disease or implant failure. Clinical data on calcium-incorporated nanostructured (XPEED) surfaces remain limited. Aim. To compare the time to clinical–radiological readiness for prosthetic loading of XPEED and sandblasted acid-etched (SLA) implants placed under a protocol adapted to bone quality (D1–D4), and to propose a clinical algorithm for preventing peri-implant complications. Materials and methods. In this comparative clinical observational study, 30 patients were allocated to two groups of 15: SLA implants (group I) and XPEED implants (group II). Bone quality was classified as D1–D4, and implant macrogeometry and osteotomy were adapted to it. Monitoring included plaque, bleeding on probing (BOP), probing depth (PD), suppuration, mobility, standardised periapical radiographs and, where clinically indicated, cone-beam computed tomography (CBCT)",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "implant dentistry",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25280699",
+      "title": "DENTAL IMPLANTATLARGA TAYANUVCHI PROTEZLARNI ERTA FUNKSIONAL YUKLASHDA CHAYNASH MUSHAKLARI BIOELEKTRIK FAOLLIGINING ADAPTIV O'ZGARISHLARI",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25280699",
+      "doi": "10.5281/zenodo.25280699",
+      "date": "2026-12-16",
+      "description": "Dolzarbligi. Dental implantatlarga tayanuvchi protezlar tish qatori nuqsonlarida chaynash funksiyasini tiklashga xizmat qiladi. Biroq protezning mexanik barqarorligi chaynash mushaklari faoliyati to‘liq tiklanganini anglatmaydi. Xalqaro implantologiya konsensusiga ko‘ra, implantat o‘rnatilgandan keyin 1 hafta ichida yuklash darhol, 1 haftadan 2 oygacha yuklash esa erta funksional yuklash hisoblanadi [1]. Yuzaki elektromiografiya (sEMG) yordamida chaynash mushaklarining yangi okklyuzion sharoitga moslashishini obyektiv baholash mumkin.",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "implant dentistry",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "figshare-10-6084-m9-figshare-31239889-v5",
+      "title": "DentVoxel: A dental cone-beam computed tomography dataset with instance-level annotations of 38 anatomical structures",
+      "source": "Figshare",
+      "url": "https://figshare.com/articles/dataset/DentVoxel_a_fully_annotated_dental_CBCT_dataset_with_38_instance_anatomical_structures/31239889",
+      "doi": "10.6084/m9.figshare.31239889.v5",
+      "date": "2026-12-16",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "periodontal",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "figshare-10-6084-m9-figshare-35343157-v1",
+      "title": "Smoc2+ Cells Drive Periodontal Homeostasis and Bone Regeneration",
+      "source": "Figshare",
+      "url": "https://figshare.com/articles/dataset/Untitled_Item/35343157",
+      "doi": "10.6084/m9.figshare.35343157.v1",
+      "date": "2026-12-16",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "tooth",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "figshare-10-3389-fcimb-2026-2051451-s001",
+      "title": "Table 2_Thermosensitive injectable hydrogels for local periodontitis therapy: antimicrobial, biofilm-related, and host-modulatory evidence—a scoping review.xlsx",
+      "source": "Figshare",
+      "url": "https://frontiersin.figshare.com/articles/dataset/Table_2_Thermosensitive_injectable_hydrogels_for_local_periodontitis_therapy_antimicrobial_biofilm-related_and_host-modulatory_evidence_a_scoping_review_xlsx/35338714",
+      "doi": "10.3389/fcimb.2026.2051451.s001",
+      "date": "2026-12-16",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "periodontal",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25284468",
+      "title": "Dataset for the article \"Oral health promoters' perspectives on implementing Slovenia's national preventive program for children and adolescents\"",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25284468",
+      "doi": "10.5281/zenodo.25284468",
+      "date": "2026-12-16",
+      "description": "This dataset, derived from a nationwide survey of the Oral Health Education Programme for Children and Adolescents (VUZOM) in Slovenia, includes responses from 81 oral health promoters across all nine health regions, collected in February and March 2025. It contains detailed variables on demographic and professional characteristics, workforce capacity, working conditions, education and training, self-assessed knowledge, programme delivery, preventive activities, interprofessional collaboration, perceived implementation challenges and improvement suggestions. Data were collected using a specifically developed, anonymous, web-based questionnaire comprising 38 closed- and open-ended questions, designed to capture both quantitative and qualitative aspects of programme implementation.",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "implant dentistry",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25283908",
+      "title": "Supplementary tables for the article \"Oral health promoters' perspectives on implementing Slovenia's national preventive program for children and adolescents\"",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25283908",
+      "doi": "10.5281/zenodo.25283908",
+      "date": "2026-12-16",
+      "description": "This supplementary material accompanies a nationwide study of the Oral Health Education Programme for Children and Adolescents (VUZOM) in Slovenia, based on responses from 81 oral health promoters across all nine health regions, collected in February and March 2025. It provides questionnaire response categories and variable coding, together with additional descriptive and inferential statistical analyses of working conditions, individual treatment provision, self-assessed oral health knowledge, knowledge delivery approaches and programme implementation frequency. This material complements the main manuscript and supports the transparency and interpretation of the reported findings.",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "unclear",
+      "status": "unverified",
+      "query": "implant dentistry",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
     {
       "id": "zenodo-10-5281-zenodo-25231026",
       "title": "Data record: Simulated Multimodal Network Access to Dental Care in Megacities",
@@ -337,7 +449,7 @@
       "access": "Publication; dataset access unconfirmed",
       "source_type": "publication_lead",
       "status": "unverified",
-      "query": "periodontal",
+      "query": "CBCT",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16"
     },
@@ -359,9 +471,9 @@
     },
     {
       "id": "figshare-10-3389-fimmu-2025-1705047",
-      "title": "Table 5_Integrative bulk and single-cell transcriptome analyses reveal integrated stress response-related biomarkers in periodontitis with experimental validation.xlsx",
+      "title": "Table 9_Integrative bulk and single-cell transcriptome analyses reveal integrated stress response-related biomarkers in periodontitis with experimental validation.xlsx",
       "source": "Figshare",
-      "url": "https://frontiersin.figshare.com/articles/dataset/Table_5_Integrative_bulk_and_single-cell_transcriptome_analyses_reveal_integrated_stress_response-related_biomarkers_in_periodontitis_with_experimental_validation_xlsx/35241259",
+      "url": "https://frontiersin.figshare.com/articles/dataset/Table_9_Integrative_bulk_and_single-cell_transcriptome_analyses_reveal_integrated_stress_response-related_biomarkers_in_periodontitis_with_experimental_validation_xlsx/35241271",
       "doi": "10.3389/fimmu.2025.1705047",
       "date": "2026-12-07",
       "description": "",
@@ -513,7 +625,7 @@
       "access": "Publication; dataset access unconfirmed",
       "source_type": "publication_lead",
       "status": "unverified",
-      "query": "orthodontic",
+      "query": "CBCT",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16"
     },
@@ -5814,7 +5926,7 @@
       "last_seen": "2026-10-19"
     }
   ],
-  "total_records": 361,
-  "new_this_scan": 4,
+  "total_records": 368,
+  "new_this_scan": 7,
   "note": "Automatically discovered public metadata only. Every record is unverified; Europe PMC records are publication leads, not confirmed datasets. Sources may fail or be rate-limited. Not an exhaustive index."
 }
