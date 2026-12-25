@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:17:05Z",
+  "updated_at": "2026-12-25T13:06:07Z",
   "sources": [
     "Zenodo",
     "Figshare",
@@ -51,7 +51,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35484043-v1",
@@ -67,7 +67,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35479171-v1",
@@ -83,7 +83,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-avirel-uk-dental-ai-receptionist-prices-2026",
@@ -99,7 +99,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25558542",
@@ -115,7 +115,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-60334-data-josnusd-35185411-v1",
@@ -131,7 +131,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-60334-data-josnusd-35184526-v1",
@@ -147,7 +147,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-imaging-indication-and-constraint-verificati",
@@ -163,7 +163,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-dental-implant-treatment-sequence-and-loading-timing-constrai",
@@ -179,7 +179,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-oral-and-maxillofacial-surgery-operative-record-consistency-b",
@@ -195,7 +195,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-orthodontic-cephalometric-measurement-and-diagnostic-consiste",
@@ -211,7 +211,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-linggarendra24-sts-3d-tooth",
@@ -227,7 +227,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-frma-2026-1984647-s002",
@@ -243,7 +243,7 @@
       "status": "unverified",
       "query": "implant dentistry",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-frma-2026-1984647-s003",
@@ -259,7 +259,7 @@
       "status": "unverified",
       "query": "implant dentistry",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25499682",
@@ -275,7 +275,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-fdmed-2026-2074165-s001",
@@ -291,7 +291,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-4436-jass-10409",
@@ -307,7 +307,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25423610",
@@ -323,7 +323,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-1186-s40729-026-00747-6",
@@ -339,7 +339,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-1186-s40510-026-00658-7",
@@ -355,7 +355,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s002",
@@ -371,7 +371,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s004",
@@ -387,7 +387,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s003",
@@ -403,7 +403,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35382610-v1",
@@ -419,7 +419,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-1371-journal-pone-0363214-t002",
@@ -435,7 +435,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-1371-journal-pone-0363214-t001",
@@ -451,7 +451,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35374645-v1",
@@ -467,7 +467,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35343157-v2",
@@ -483,7 +483,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25304969",
@@ -499,7 +499,7 @@
       "status": "unverified",
       "query": "CBCT",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25291402",
@@ -515,7 +515,7 @@
       "status": "unverified",
       "query": "CBCT",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-31239889-v5",
@@ -531,7 +531,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-3389-fcimb-2026-2051451-s001",
@@ -547,7 +547,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-avirel-factlisted-dental-websites-london-madrid-nyc-2026",
@@ -563,7 +563,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-eval",
@@ -579,7 +579,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-dental-emergency-recognition-and-referral-constraint-verifica",
@@ -595,7 +595,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-orthodontic-treatment-plan-constraint-verification-benchmark",
@@ -611,7 +611,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-sft-v13-tooluse",
@@ -627,7 +627,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-smpo-v6",
@@ -643,7 +643,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-3390-diagnostics16234157",
@@ -659,7 +659,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-maxnotmarx-dental-triagebench",
@@ -675,7 +675,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-xiong007-us-medical-clinics-dental-npi-sample-2026",
@@ -691,7 +691,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-specstreamai-fda-device-dental-medical-devices-list-2026",
@@ -707,7 +707,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35224946-v1",
@@ -723,7 +723,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-dentalcostscal-us-dental-price-cost-index-dpci-by-state",
@@ -739,7 +739,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-specstreamai-global-dental-clinics-2026",
@@ -755,7 +755,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35221116-v1",
@@ -771,7 +771,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-24801543",
@@ -787,7 +787,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-3390-jcm15239443",
@@ -803,7 +803,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-sedation-safety-constraint-verification-benc",
@@ -819,7 +819,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-trauma-management-constraint-verification-be",
@@ -835,7 +835,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "europe-pmc-10-3390-jcm15229123",
@@ -851,7 +851,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35070060-v1",
@@ -867,7 +867,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-31963920-v1",
@@ -883,7 +883,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-virtualconsultantonline-orthodontic-access-uk",
@@ -899,7 +899,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-bitanan-tooth-points-mappingtable",
@@ -915,7 +915,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-33204999-v1",
@@ -931,7 +931,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-dentalpicorivera-key-dental-health-indicators-for-public-education",
@@ -947,7 +947,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-test-authoring-dental-panoramic-findings-pooled-clinics",
@@ -963,7 +963,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-25403-upresearchdata-34993864-v1",
@@ -979,7 +979,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-yong56-possible-tooth-ae5440",
@@ -995,7 +995,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-benchmark",
@@ -1011,7 +1011,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-23610466",
@@ -1027,7 +1027,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-classification",
@@ -1043,7 +1043,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-6084-m9-figshare-34069407-v1",
@@ -1059,7 +1059,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-1371-journal-pone-0358261-t005",
@@ -1075,7 +1075,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-1371-journal-pone-0358261-t004",
@@ -1091,7 +1091,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "figshare-10-1371-journal-pone-0358261-t002",
@@ -1107,7 +1107,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-22641950",
@@ -1123,7 +1123,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-samin-yadollahi-26-panoramic-x-ray-tooth",
@@ -1139,7 +1139,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-yiz0307-dentalvoice",
@@ -1155,7 +1155,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-alliecat035-tooth",
@@ -1171,7 +1171,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-by-city-2026",
@@ -1187,7 +1187,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-procedure-cost-2026",
@@ -1203,7 +1203,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-index-2026",
@@ -1219,7 +1219,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-emad2001-delr-cephalometric-convnextv2",
@@ -1235,7 +1235,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-electricsheepafrica-africa-synth-cancer-oral-cancer-head-neck-africa-all",
@@ -1251,7 +1251,7 @@
       "status": "unverified",
       "query": "oral cancer",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-ttimur-dental-cavity-kg",
@@ -1267,7 +1267,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-praharshita2007-oral-cancer",
@@ -1283,7 +1283,7 @@
       "status": "unverified",
       "query": "oral cancer",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-wildstash-periodontal-reasoning-40k",
@@ -1299,7 +1299,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-docty-oral-cancer",
@@ -1315,7 +1315,7 @@
       "status": "unverified",
       "query": "oral cancer",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25541418",
@@ -6679,6 +6679,6 @@
     }
   ],
   "total_records": 415,
-  "new_this_scan": 5,
+  "new_this_scan": 0,
   "note": "Automatically discovered public metadata only. Every record is unverified; Europe PMC records are publication leads, not confirmed datasets. Sources may fail or be rate-limited. Not an exhaustive index."
 }
