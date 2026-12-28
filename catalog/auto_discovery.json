@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:42:16Z",
+  "updated_at": "2026-12-28T15:38:52Z",
   "sources": [
     "Zenodo",
     "Figshare",
@@ -10,16 +10,16 @@
     {
       "source": "Zenodo",
       "query_count": 10,
-      "successful_queries": 6,
-      "failed_queries": 4,
-      "retrieved_candidate_matches": 6
+      "successful_queries": 10,
+      "failed_queries": 0,
+      "retrieved_candidate_matches": 12
     },
     {
       "source": "Figshare",
       "query_count": 10,
       "successful_queries": 10,
       "failed_queries": 0,
-      "retrieved_candidate_matches": 36
+      "retrieved_candidate_matches": 37
     },
     {
       "source": "Hugging Face",
@@ -38,6 +38,86 @@
   ],
   "records": [
     {
+      "id": "zenodo-10-5281-zenodo-25719514",
+      "title": "Microbial ecology of infrabony and suprabony defects in an untreated periodontal cohort",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25719514",
+      "doi": "10.5281/zenodo.25719514",
+      "date": "2026-12-28",
+      "description": "",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "periodontal",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25719751",
+      "title": "Data and code for: Self-Reported Oral Health for Identifying Untreated Coronal Caries in US Adults: Development and Internal Validation of a Prediction Model",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25719751",
+      "doi": "10.5281/zenodo.25719751",
+      "date": "2026-12-28",
+      "description": "This dataset contains the data and code of a study on whether self-reported oral health helps to identify untreated coronal caries in US adults. The study used 6,345 dentate adults aged 30 or older from the National Health and Nutrition Examination Survey (NHANES), 2017–March 2020, of whom 1,464 had untreated coronal caries. The data file contains the three unmodified NHANES public-use files used (P_DEMO, P_OHQ and P_OHXDEN), a data dictionary, the aggregate results, the tables of the article and its supplement in CSV, and Figure 1. The code file contains the Python programs for the outcome algorithm, the logistic models, the elastic net and gradient boosting, the design-based cross-validation, the jackknife intervals, the analyses by group and the sensitivity analyses, and an R program that replicates the main results. The NHANES files come from the National Center for Health Statistics and may be used for statistical reporting and analysis only. Users must not try to identify any per",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-3389-fevo-2026-2017446-s002",
+      "title": "Data Sheet 1_Decoupled dietary proxies reveal differences in cumulative dental wear among later Pleistocene vervets.zip",
+      "source": "Figshare",
+      "url": "https://frontiersin.figshare.com/articles/dataset/Data_Sheet_1_Decoupled_dietary_proxies_reveal_differences_in_cumulative_dental_wear_among_later_Pleistocene_vervets_zip/35500579",
+      "doi": "10.3389/fevo.2026.2017446.s002",
+      "date": "2026-12-28",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-gsms-b-indian-law-national-dental-commission-act-2023",
+      "title": "GSMS-B/indian-law-national-dental-commission-act-2023",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/GSMS-B/indian-law-national-dental-commission-act-2023",
+      "doi": "",
+      "date": "2026-12-27",
+      "description": "⚖️ National Dental Commission Act, 2023 Structured JSON (59 Sections) + Official India Code Source PDF 📖 Overview This dataset contains the complete, structured statutory text of National Dental Commission Act, 2023 parsed from the official India Code (indiacode.nic.in) publication maintained by the Legislative Department, Ministry of Law and Justice, Government of India, bundled alongside the original source PDF. Field Value Official Statute National… See the full description on the dataset page: https://huggingface.co/datasets/GSMS-B/indian-law-national-dental-commission-act-2023.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25650960",
+      "title": "Experimental Helical Gearbox Fault Vibration Dataset Acquired at 5120 Hz Under Variable Speeds Across Two Trials",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25650960",
+      "doi": "10.5281/zenodo.25650960",
+      "date": "2026-12-26",
+      "description": "The experimental dataset comprises three-axis vibration measurements acquired from a helical gearbox using a triaxial accelerometer with a sensitivity of 99.9 mV/g. Data was collected across five distinct gear health conditions: healthy gear, electrical discharge machining (EDM) crack, hub wear, single tooth removal, and tooth chip damage. For each health state, signals were recorded at a sampling frequency of 5,120 Hz over a duration of approximately 5 minutes per trial and stored in .mat file format. Experiments were conducted under two constant rotational speeds of 2,600 rpm and 2,700 rpm with two independent sets of trials performed per speed condition to ensure repeatability.",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "tooth",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
       "id": "zenodo-10-5281-zenodo-25667192",
       "title": "Data and analysis code for: Patient safety information in the cross-border dental care market: a four-country cross-sectional study of commercial platform profiles and clinic websites",
       "source": "Zenodo",
@@ -51,7 +131,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35494984-v1",
@@ -67,7 +147,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-medicalmarketing-spain-dental-clinics-google-reviews-2026",
@@ -83,7 +163,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35484043-v1",
@@ -99,7 +179,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35479171-v1",
@@ -115,7 +195,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-avirel-uk-dental-ai-receptionist-prices-2026",
@@ -131,7 +211,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-60334-data-josnusd-35185411-v1",
@@ -147,7 +227,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-60334-data-josnusd-35184526-v1",
@@ -163,7 +243,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-imaging-indication-and-constraint-verificati",
@@ -179,7 +259,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-dental-implant-treatment-sequence-and-loading-timing-constrai",
@@ -195,7 +275,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-oral-and-maxillofacial-surgery-operative-record-consistency-b",
@@ -211,7 +291,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-orthodontic-cephalometric-measurement-and-diagnostic-consiste",
@@ -227,7 +307,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-linggarendra24-sts-3d-tooth",
@@ -243,7 +323,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-frma-2026-1984647-s002",
@@ -259,7 +339,7 @@
       "status": "unverified",
       "query": "implant dentistry",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-frma-2026-1984647-s003",
@@ -275,7 +355,7 @@
       "status": "unverified",
       "query": "implant dentistry",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "zenodo-10-5281-zenodo-25499682",
@@ -291,7 +371,7 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-fdmed-2026-2074165-s001",
@@ -307,7 +387,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-4436-jass-10409",
@@ -323,7 +403,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "zenodo-10-5281-zenodo-25423610",
@@ -339,7 +419,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-1186-s40729-026-00747-6",
@@ -355,7 +435,7 @@
       "status": "unverified",
       "query": "implant dentistry",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-1186-s40510-026-00658-7",
@@ -371,7 +451,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s002",
@@ -387,7 +467,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s004",
@@ -403,7 +483,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-fbioe-2026-2020225-s003",
@@ -419,7 +499,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35382610-v1",
@@ -435,7 +515,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-1371-journal-pone-0363214-t002",
@@ -451,7 +531,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-1371-journal-pone-0363214-t001",
@@ -467,7 +547,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35374645-v1",
@@ -483,7 +563,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35343157-v2",
@@ -499,7 +579,23 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25304969",
+      "title": "PROGNOSTICATION OF PROSTHODONTIC TREATMENT OUTCOMES BASED ON IMPLANT STABILITY DYNAMICS AND MARGINAL BONE LEVEL CHANGES UNDER EARLY FUNCTIONAL LOADING",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25304969",
+      "doi": "10.5281/zenodo.25304969",
+      "date": "2026-12-16",
+      "description": "Accurate prognostication of prosthodontic treatment outcomes under early functional loading requires integrating quantitative implant stability trajectories with early marginal bone level (MBL) remodeling thresholds. While insertion torque value (ITV >=30–35 Ncm) and implant stability quotient (ISQ >=65–70) guide initial loading eligibility, single baseline measurements show limited standalone predictive accuracy (ROC AUC ~0.506) compared with serial resonance frequency analysis (RFA) across the 20- to 60-day remodeling dip. Concurrently, early MBL—particularly thresholds >0.44–0.50 mm within the first 6 months post-loading—serves as a critical predictor of progressive peri-implantitis and long-term prosthetic survival. Synthesizing 15 peer-reviewed clinical studies, systematic reviews, and meta-analyses, this review outlines a multiparametric prognostic model combining serial ISQ dynamics, early radiographic MBL changes, CBCT bone density, keratinized tissue width, and platform-switch",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "CBCT",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-31239889-v5",
@@ -515,7 +611,7 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-3389-fcimb-2026-2051451-s001",
@@ -531,7 +627,23 @@
       "status": "unverified",
       "query": "periodontal",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-25291402",
+      "title": "EARLY PROSTHETIC LOADING OF CALCIUM-INCORPORATED NANOSTRUCTURED (XPEED) VERSUS SANDBLASTED ACID-ETCHED (SLA) DENTAL IMPLANTS WITHIN A BONE QUALITY–ADAPTED PROTOCOL FOR THE PREVENTION OF PERI-IMPLANT DISEASE: A COMPARATIV",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/25291402",
+      "doi": "10.5281/zenodo.25291402",
+      "date": "2026-12-16",
+      "description": "Background. Bioactive implant surfaces may allow earlier prosthetic loading, but shorter protocols must not raise the risk of peri-implant disease or implant failure. Clinical data on calcium-incorporated nanostructured (XPEED) surfaces remain limited. Aim. To compare the time to clinical–radiological readiness for prosthetic loading of XPEED and sandblasted acid-etched (SLA) implants placed under a protocol adapted to bone quality (D1–D4), and to propose a clinical algorithm for preventing peri-implant complications. Materials and methods. In this comparative clinical observational study, 30 patients were allocated to two groups of 15: SLA implants (group I) and XPEED implants (group II). Bone quality was classified as D1–D4, and implant macrogeometry and osteotomy were adapted to it. Monitoring included plaque, bleeding on probing (BOP), probing depth (PD), suppuration, mobility, standardised periapical radiographs and, where clinically indicated, cone-beam computed tomography (CBCT)",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "CBCT",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-avirel-factlisted-dental-websites-london-madrid-nyc-2026",
@@ -547,7 +659,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-eval",
@@ -563,7 +675,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-dental-emergency-recognition-and-referral-constraint-verifica",
@@ -579,7 +691,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-orthodontic-treatment-plan-constraint-verification-benchmark",
@@ -595,7 +707,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-sft-v13-tooluse",
@@ -611,7 +723,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-henryht11111-harborview-dental-smpo-v6",
@@ -627,7 +739,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-3390-diagnostics16234157",
@@ -643,7 +755,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-maxnotmarx-dental-triagebench",
@@ -659,7 +771,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-xiong007-us-medical-clinics-dental-npi-sample-2026",
@@ -675,7 +787,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-specstreamai-fda-device-dental-medical-devices-list-2026",
@@ -691,7 +803,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35224946-v1",
@@ -707,7 +819,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-dentalcostscal-us-dental-price-cost-index-dpci-by-state",
@@ -723,7 +835,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-specstreamai-global-dental-clinics-2026",
@@ -732,14 +844,14 @@
       "url": "https://huggingface.co/datasets/SpecStreamAI/global-dental-clinics-2026",
       "doi": "",
       "date": "2026-12-04",
-      "description": "Global Dental Clinics Directory by Country 2026 Dental clinics in 47 countries from the Overture Maps release of November 18, 2026, 195,206 clinics from the United States, Brazil, Germany, Mexico, Italy, India, Japan, the United Kingdom, the Philippines, Spain, Turkey and more, each with its name, website, city, region, country, category, other categories, match confidence, Overture ID and source. The sample takes rows from every country in turn. Phone numbers are left out, and… See the full description on the dataset page: https://huggingface.co/datasets/SpecStreamAI/global-dental-clinics-2026.",
+      "description": "Global Dental Clinics Directory by Country 2026 Dental clinics in 49 countries from the Overture Maps release of November 18, 2026, 207,099 clinics from the United States, Brazil, Germany, Mexico, Italy, India, Japan, the United Kingdom, the Philippines, Spain, Turkey and more, each with its name, website, city, region, country, category, other categories, match confidence, Overture ID and source. The sample takes rows from every country in turn. Phone numbers are left out, and… See the full description on the dataset page: https://huggingface.co/datasets/SpecStreamAI/global-dental-clinics-2026.",
       "license": "",
       "access": "See dataset card",
       "source_type": "dataset",
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35221116-v1",
@@ -755,7 +867,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-3390-jcm15239443",
@@ -771,7 +883,7 @@
       "status": "unverified",
       "query": "temporomandibular",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-sedation-safety-constraint-verification-benc",
@@ -787,7 +899,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-healthcare-biomedical-ai-pediatric-dental-trauma-management-constraint-verification-be",
@@ -803,7 +915,7 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "europe-pmc-10-3390-jcm15229123",
@@ -819,7 +931,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-35070060-v1",
@@ -835,7 +947,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-31963920-v1",
@@ -851,7 +963,7 @@
       "status": "unverified",
       "query": "cephalometric",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-virtualconsultantonline-orthodontic-access-uk",
@@ -867,7 +979,7 @@
       "status": "unverified",
       "query": "orthodontic",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-bitanan-tooth-points-mappingtable",
@@ -883,7 +995,7 @@
       "status": "unverified",
       "query": "tooth",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     {
       "id": "figshare-10-6084-m9-figshare-33204999-v1",
@@ -899,7 +1011,375 @@
       "status": "unverified",
       "query": "maxillofacial",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-25403-upresearchdata-34993864-v1",
+      "title": "Assessment of common errors of digital panoramic radiographs in a South African Oral and Dental Hospital",
+      "source": "Figshare",
+      "url": "https://researchdata.up.ac.za/articles/dataset/Assessment_of_common_errors_of_digital_panoramic_radiographs_in_a_South_African_Oral_and_Dental_Hospital/34993864",
+      "doi": "10.25403/upresearchdata.34993864.v1",
+      "date": "2026-11-17",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "maxillofacial",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-yong56-possible-tooth-ae5440",
+      "title": "yong56/possible-tooth-ae5440",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/yong56/possible-tooth-ae5440",
+      "doi": "",
+      "date": "2026-11-04",
+      "description": "possible-tooth-ae5440 Synthetic products test data: 39 rows in data.csv. All values are randomly generated fictional examples, not real observations, products, or user activity. Intended only for CSV loading and pipeline tests; not suitable for scientific or business conclusions. Columns are sampled independently and do not model real-world correlations. Fields sample_id: random identifier for this generated sample. row_id: sequential row number starting at 1.… See the full description on the dataset page: https://huggingface.co/datasets/yong56/possible-tooth-ae5440.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "tooth",
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-benchmark",
+      "title": "emad2001/dental-implant-brand-benchmark",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark",
+      "doi": "",
+      "date": "2026-10-29",
+      "description": "Dental implant brand benchmark (Bego / Bicon / ITI) 3,276 implant crops from 2,064 radiographs (1,011 Roboflow filename prefixes merged via 256-bit dHash ≤ 12 bits into 1,009 source-radiograph groups; threshold invariant across 4–32 bits, minimum cross-split distance ≥ 33 bits) of the public Roboflow dataset dental-implant-nyw2h/-dental-implant (version 1, CC BY 4.0), with fixed source-radiograph-level (source-radiograph-grouped) 5-fold splits. Because patient identifiers are… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-23610466",
+      "title": "Comparative cephalometric assessment of the BioBiteCorrector® and Herbst appliances combined with fixed appliances in Class II patients: a retrospective cohort study",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/23610466",
+      "doi": "10.5281/zenodo.23610466",
+      "date": "2026-10-24",
+      "description": "Dataset for all analyses of the paper: will be initially be made available only to the editor and peer-reviewers; post-acceptance, it will be made openly available to all.",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-classification",
+      "title": "emad2001/dental-implant-brand-classification",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/emad2001/dental-implant-brand-classification",
+      "doi": "",
+      "date": "2026-10-10",
+      "description": "Dental implant brand classification — Full Archive & Revision v1.3 (doi:10.57967/hf/11331) Complete experimental archive accompanying: Savabieh S, Sharifi ME, Jamallivani Z. Deep learning identification of dental implant systems on periapical radiographs: source-radiograph-level evaluation reveals inflated performance and limited cross-domain robustness (Revision v1.3, December 2026). Clean Benchmark Crops (3,276 crops, folds.json): emad2001/dental-implant-brand-benchmark (CC… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/dental-implant-brand-classification.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-6084-m9-figshare-34069407-v1",
+      "title": "Comparative immediate post-treatment outcomes of mandibular mini-implant-supported multiloop edgewise archwire therapy in skeletal Class II malocclusion: a non-randomized bidirectional cohort study",
+      "source": "Figshare",
+      "url": "https://figshare.com/articles/dataset/Comparative_immediate_post-treatment_outcomes_of_mandibular_mini-implant-supported_multiloop_edgewise_archwire_therapy_in_skeletal_Class_II_malocclusion_a_non-randomized_bidirectional_cohort_study/34069407",
+      "doi": "10.6084/m9.figshare.34069407.v1",
+      "date": "2026-10-05",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-1371-journal-pone-0358261-t005",
+      "title": "Tooth-specific signed IA-PAMD and correlations with apical bone dimensions.",
+      "source": "Figshare",
+      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-specific_signed_IA-PAMD_and_correlations_with_apical_bone_dimensions_p_/33812524",
+      "doi": "10.1371/journal.pone.0358261.t005",
+      "date": "2026-09-15",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-1371-journal-pone-0358261-t004",
+      "title": "Tooth-level frequency of alveolar bone measurements below 0.5 and 1.0 mm.",
+      "source": "Figshare",
+      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-level_frequency_of_alveolar_bone_measurements_below_0_5_and_1_0_mm_p_/33812518",
+      "doi": "10.1371/journal.pone.0358261.t004",
+      "date": "2026-09-15",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "figshare-10-1371-journal-pone-0358261-t002",
+      "title": "Tooth-specific alveolar bone thickness.",
+      "source": "Figshare",
+      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-specific_alveolar_bone_thickness_p_/33812509",
+      "doi": "10.1371/journal.pone.0358261.t002",
+      "date": "2026-09-15",
+      "description": "",
+      "license": "",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "zenodo-10-5281-zenodo-22641950",
+      "title": "ARTIFICIAL INTELLIGENCE IN ORTHODONTICS: DIAGNOSIS, DISPUTE RESOLUTION, AND OUTCOME PREDICTION",
+      "source": "Zenodo",
+      "url": "https://zenodo.org/records/22641950",
+      "doi": "10.5281/zenodo.22641950",
+      "date": "2026-09-07",
+      "description": "Artificial intelligence (AI) is increasingly influencing orthodontic diagnosis, treatment planning, clinical communication, and prediction of treatment outcomes. Machine-learning and deep-learning systems can analyze radiographs, photographs, three-dimensional scans, and clinical records to identify anatomical landmarks, classify malocclusions, detect impacted teeth, estimate skeletal relationships, and forecast changes associated with orthodontic treatment. This article reviews the role of AI in orthodontics with particular attention to three applications: diagnosis, dispute resolution, and outcome prediction. A narrative review was conducted using recent scientific literature, systematic reviews, clinical studies, and international guidance on AI governance in healthcare. The available evidence suggests that AI systems can achieve moderate to high diagnostic performance, although reported accuracy varies substantially according to the task, dataset, image quality, reference standard,",
+      "license": "cc-by-4.0",
+      "access": "See original record",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-samin-yadollahi-26-panoramic-x-ray-tooth",
+      "title": "samin-yadollahi-26/panoramic_x-ray_tooth",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/samin-yadollahi-26/panoramic_x-ray_tooth",
+      "doi": "",
+      "date": "2026-09-05",
+      "description": "Panoramic X-ray Tooth Dataset Description This dataset, curated by Humans in the Loop, features over 500 panoramic dental X-ray images, complete with segmentation masks and annotation files. Designed to support dental research, machine learning model development, and automated dental diagnostics, the dataset showcases a variety of dental conditions and tooth structures. The high-quality segmentation masks, produced through expert human annotation, enhance the… See the full description on the dataset page: https://huggingface.co/datasets/samin-yadollahi-26/panoramic_x-ray_tooth.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "tooth",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-yiz0307-dentalvoice",
+      "title": "YiZ0307/DentalVoice",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/YiZ0307/DentalVoice",
+      "doi": "",
+      "date": "2026-08-27",
+      "description": "DentalVoice: A Chinese Dental Doctor-Patient Dialogue Dataset DentalVoice 是一个中文牙科医患对话数据集。每个病例来自真实口腔门诊记录，先经 RAG 检索临床问诊指南，再由大语言模型扩展为多轮咨询对话脚本，最后可用 TTS 合成语音。数据集覆盖洁牙、根管治疗、牙齿修复、拔牙、儿童牙科等常见场景，对话流程包含主诉询问、病史采集、口腔检查、诊断解释与治疗方案讨论。 本发布包包含 13,861 条匿名化对话脚本、13,824 段合成音频（约 274.5 小时）、牙科问诊知识图谱、GEPA 优化后的患者提示词，以及生成流水线与评测脚本。合作诊所采集的真实录音按伦理审批要求留存在当地，不予发布；发布包中的音频全部为 TTS 合成语音。 Dataset Statistics 指标 数值 对话病例数 13,861 对话轮次总数 162,612 医生轮次 91,918 患者轮次 70,694 平均每例轮次 11.7… See the full description on the dataset page: https://huggingface.co/datasets/YiZ0307/DentalVoice.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-oralsurgery-dental-implant-surgery-sample",
+      "title": "OralSurgery/dental-implant-surgery-sample",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/OralSurgery/dental-implant-surgery-sample",
+      "doi": "",
+      "date": "2026-08-07",
+      "description": "Dental Implant Surgery — Multimodal Annotated Video (Full-Mouth Three-Camera Sample) A public preview of one complete full-mouth implant rehabilitation — both jaws in a single session, six implants in the maxilla and six in the mandible with multi-unit abutments — recorded by three synchronised cameras in a working operating room, with the surgeons' own words aligned to the picture and every keyframe annotated across six layers (L0–L5). Authors Data and… See the full description on the dataset page: https://huggingface.co/datasets/OralSurgery/dental-implant-surgery-sample.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-alliecat035-tooth",
+      "title": "Alliecat035/tooth",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/Alliecat035/tooth",
+      "doi": "",
+      "date": "2026-06-24",
+      "description": "",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "tooth",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-by-city-2026",
+      "title": "tresor2k/us-dental-cost-by-city-2026",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/tresor2k/us-dental-cost-by-city-2026",
+      "doi": "",
+      "date": "2026-06-23",
+      "description": "US Dental Cost by City / Metro (2026): withdrawn This dataset no longer contains prices. Do not use earlier copies. It listed an average implant price and a number of dental clinics for 206 U.S. cities. Correction notices October 25, 2026. City implant prices and clinic counts are withdrawn. We have no documented source for either: no collection record, no script and no primary source. They were written in an AI-assisted session and presented as observed prices.… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-cost-by-city-2026.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-procedure-cost-2026",
+      "title": "tresor2k/us-dental-procedure-cost-2026",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/tresor2k/us-dental-procedure-cost-2026",
+      "doi": "",
+      "date": "2026-06-23",
+      "description": "US Dental Procedure Cost by Procedure Type (2026) Estimated national low, average and high prices for eight common dental procedures in the United States. Four more procedures are listed without figures, because their source does not license redistribution. Compiled by the Real Dental Costs Data & Research Team. This is pricing and market research, not medical advice. Correction notices December 23, 2026. Crown, veneer, denture and braces figures are removed from… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-procedure-cost-2026.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-index-2026",
+      "title": "tresor2k/us-dental-cost-index-2026",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/tresor2k/us-dental-cost-index-2026",
+      "doi": "",
+      "date": "2026-06-03",
+      "description": "US Dental Cost Index by State (2026) Estimated average price of one complete dental implant in each of the 50 U.S. states and the District of Columbia, with a Restorative Cost Index (100 = national average, $4,507). Compiled by the Real Dental Costs Data & Research Team. This is pricing and market research, not medical advice. Correction notices October 25, 2026. The single-implant figures are an editorial estimate (edition 2026.1), not collected prices. Earlier… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-cost-index-2026.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-emad2001-delr-cephalometric-convnextv2",
+      "title": "emad2001/DeLR-Cephalometric-ConvNeXtV2",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/emad2001/DeLR-Cephalometric-ConvNeXtV2",
+      "doi": "",
+      "date": "2026-04-27",
+      "description": "DeLR – Dual-encoder Landmark Regression A PyTorch implementation of the DeLR (Dual-encoder Landmark Regression) architecture for cephalometric landmark detection, evaluated on three public datasets: Aariz Cephalograms — 1000 images, 29 annotated landmarks (700 / 150 / 150 train/valid/test). CephAdoAdu Dataset — 700 images, 10 landmarks, mixed adolescent + adult cohort (the public release contains the official 400-image training part and 300-image validation part; the 300… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/DeLR-Cephalometric-ConvNeXtV2.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "cephalometric",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-electricsheepafrica-africa-synth-cancer-oral-cancer-head-neck-africa-all",
+      "title": "electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all",
+      "doi": "",
+      "date": "2026-02-22",
+      "description": "Oral Cancer Head Neck Africa | Africa (Electric Sheep Africa metadata inventory) Size category: 1K<n<10K - Formats: csv - Sector: health - Engineered by Electric Sheep Africa TL;DR This dataset is part of the Electric Sheep Africa catalog on Hugging Face. It is indexed for African data discovery with standardized metadata, loading guidance, provenance notes, and analyst-oriented context. What This Dataset Covers Health datasets help researchers… See the full description on the dataset page: https://huggingface.co/datasets/electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "oral cancer",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-ttimur-dental-cavity-kg",
+      "title": "TTimur/dental-cavity-kg",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/TTimur/dental-cavity-kg",
+      "doi": "",
+      "date": "2026-02-20",
+      "description": "KyrgyzDentex: Dental Radiograph Dataset from Kyrgyzstan KyrgyzDentex is a dental radiograph dataset from Kyrgyzstan for caries (cavity) detection. To our knowledge, it is the first publicly available annotated dental X-ray dataset from Central Asia. It has 5,224 radiographs of two types: Modality Images Annotated Format Archive Periapical (intraoral, single-tooth region) 3,848 564 BMP lens.zip (1.4 GB) Panoramic (full-arch OPG) 1,376 1,366 JPEG panaram.zip (1.7… See the full description on the dataset page: https://huggingface.co/datasets/TTimur/dental-cavity-kg.",
+      "license": "",
+      "access": "Gated",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "dental",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-praharshita2007-oral-cancer",
+      "title": "Praharshita2007/Oral-Cancer",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/Praharshita2007/Oral-Cancer",
+      "doi": "",
+      "date": "2025-12-14",
+      "description": "",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "oral cancer",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-wildstash-periodontal-reasoning-40k",
+      "title": "Wildstash/periodontal-reasoning-40k",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/Wildstash/periodontal-reasoning-40k",
+      "doi": "",
+      "date": "2025-10-18",
+      "description": "Periodontal-Reasoning-40k 40,000 periodontal clinical reasoning examples for off-policy RLHF (KTO/DPO). Schema prompt: instruction or question completion: model response label: {+1, -1} preference label Example {\"prompt\": \"A patient's plaque score was 35% at baseline and 1% at follow-up. Determine whether the improvement is favourable according to BSP criteria (≤20% plaque or ≥50% reduction).\", \"completion\": \"The improvement is favourable.\"… See the full description on the dataset page: https://huggingface.co/datasets/Wildstash/periodontal-reasoning-40k.",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "periodontal",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "hugging-face-huggingface-co-datasets-docty-oral-cancer",
+      "title": "Docty/Oral-Cancer",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/datasets/Docty/Oral-Cancer",
+      "doi": "",
+      "date": "2024-11-24",
+      "description": "",
+      "license": "",
+      "access": "See dataset card",
+      "source_type": "dataset",
+      "status": "unverified",
+      "query": "oral cancer",
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "hugging-face-huggingface-co-datasets-dentalpicorivera-key-dental-health-indicators-for-public-education",
@@ -934,358 +1414,6 @@
       "last_seen": "2026-12-27"
     },
     {
-      "id": "figshare-10-25403-upresearchdata-34993864-v1",
-      "title": "Assessment of common errors of digital panoramic radiographs in a South African Oral and Dental Hospital",
-      "source": "Figshare",
-      "url": "https://researchdata.up.ac.za/articles/dataset/Assessment_of_common_errors_of_digital_panoramic_radiographs_in_a_South_African_Oral_and_Dental_Hospital/34993864",
-      "doi": "10.25403/upresearchdata.34993864.v1",
-      "date": "2026-11-17",
-      "description": "",
-      "license": "",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "maxillofacial",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-yong56-possible-tooth-ae5440",
-      "title": "yong56/possible-tooth-ae5440",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/yong56/possible-tooth-ae5440",
-      "doi": "",
-      "date": "2026-11-04",
-      "description": "possible-tooth-ae5440 Synthetic products test data: 39 rows in data.csv. All values are randomly generated fictional examples, not real observations, products, or user activity. Intended only for CSV loading and pipeline tests; not suitable for scientific or business conclusions. Columns are sampled independently and do not model real-world correlations. Fields sample_id: random identifier for this generated sample. row_id: sequential row number starting at 1.… See the full description on the dataset page: https://huggingface.co/datasets/yong56/possible-tooth-ae5440.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "tooth",
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-benchmark",
-      "title": "emad2001/dental-implant-brand-benchmark",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark",
-      "doi": "",
-      "date": "2026-10-29",
-      "description": "Dental implant brand benchmark (Bego / Bicon / ITI) 3,276 implant crops from 2,064 radiographs (1,011 Roboflow filename prefixes merged via 256-bit dHash ≤ 12 bits into 1,009 source-radiograph groups; threshold invariant across 4–32 bits, minimum cross-split distance ≥ 33 bits) of the public Roboflow dataset dental-implant-nyw2h/-dental-implant (version 1, CC BY 4.0), with fixed source-radiograph-level (source-radiograph-grouped) 5-fold splits. Because patient identifiers are… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "zenodo-10-5281-zenodo-23610466",
-      "title": "Comparative cephalometric assessment of the BioBiteCorrector® and Herbst appliances combined with fixed appliances in Class II patients: a retrospective cohort study",
-      "source": "Zenodo",
-      "url": "https://zenodo.org/records/23610466",
-      "doi": "10.5281/zenodo.23610466",
-      "date": "2026-10-24",
-      "description": "Dataset for all analyses of the paper: will be initially be made available only to the editor and peer-reviewers; post-acceptance, it will be made openly available to all.",
-      "license": "cc-by-4.0",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-24",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-emad2001-dental-implant-brand-classification",
-      "title": "emad2001/dental-implant-brand-classification",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/emad2001/dental-implant-brand-classification",
-      "doi": "",
-      "date": "2026-10-10",
-      "description": "Dental implant brand classification — Full Archive & Revision v1.3 (doi:10.57967/hf/11331) Complete experimental archive accompanying: Savabieh S, Sharifi ME, Jamallivani Z. Deep learning identification of dental implant systems on periapical radiographs: source-radiograph-level evaluation reveals inflated performance and limited cross-domain robustness (Revision v1.3, December 2026). Clean Benchmark Crops (3,276 crops, folds.json): emad2001/dental-implant-brand-benchmark (CC… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/dental-implant-brand-classification.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "figshare-10-6084-m9-figshare-34069407-v1",
-      "title": "Comparative immediate post-treatment outcomes of mandibular mini-implant-supported multiloop edgewise archwire therapy in skeletal Class II malocclusion: a non-randomized bidirectional cohort study",
-      "source": "Figshare",
-      "url": "https://figshare.com/articles/dataset/Comparative_immediate_post-treatment_outcomes_of_mandibular_mini-implant-supported_multiloop_edgewise_archwire_therapy_in_skeletal_Class_II_malocclusion_a_non-randomized_bidirectional_cohort_study/34069407",
-      "doi": "10.6084/m9.figshare.34069407.v1",
-      "date": "2026-10-05",
-      "description": "",
-      "license": "",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "figshare-10-1371-journal-pone-0358261-t005",
-      "title": "Tooth-specific signed IA-PAMD and correlations with apical bone dimensions.",
-      "source": "Figshare",
-      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-specific_signed_IA-PAMD_and_correlations_with_apical_bone_dimensions_p_/33812524",
-      "doi": "10.1371/journal.pone.0358261.t005",
-      "date": "2026-09-15",
-      "description": "",
-      "license": "",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "figshare-10-1371-journal-pone-0358261-t004",
-      "title": "Tooth-level frequency of alveolar bone measurements below 0.5 and 1.0 mm.",
-      "source": "Figshare",
-      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-level_frequency_of_alveolar_bone_measurements_below_0_5_and_1_0_mm_p_/33812518",
-      "doi": "10.1371/journal.pone.0358261.t004",
-      "date": "2026-09-15",
-      "description": "",
-      "license": "",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "figshare-10-1371-journal-pone-0358261-t002",
-      "title": "Tooth-specific alveolar bone thickness.",
-      "source": "Figshare",
-      "url": "https://plos.figshare.com/articles/dataset/_p_Tooth-specific_alveolar_bone_thickness_p_/33812509",
-      "doi": "10.1371/journal.pone.0358261.t002",
-      "date": "2026-09-15",
-      "description": "",
-      "license": "",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "zenodo-10-5281-zenodo-22641950",
-      "title": "ARTIFICIAL INTELLIGENCE IN ORTHODONTICS: DIAGNOSIS, DISPUTE RESOLUTION, AND OUTCOME PREDICTION",
-      "source": "Zenodo",
-      "url": "https://zenodo.org/records/22641950",
-      "doi": "10.5281/zenodo.22641950",
-      "date": "2026-09-07",
-      "description": "Artificial intelligence (AI) is increasingly influencing orthodontic diagnosis, treatment planning, clinical communication, and prediction of treatment outcomes. Machine-learning and deep-learning systems can analyze radiographs, photographs, three-dimensional scans, and clinical records to identify anatomical landmarks, classify malocclusions, detect impacted teeth, estimate skeletal relationships, and forecast changes associated with orthodontic treatment. This article reviews the role of AI in orthodontics with particular attention to three applications: diagnosis, dispute resolution, and outcome prediction. A narrative review was conducted using recent scientific literature, systematic reviews, clinical studies, and international guidance on AI governance in healthcare. The available evidence suggests that AI systems can achieve moderate to high diagnostic performance, although reported accuracy varies substantially according to the task, dataset, image quality, reference standard,",
-      "license": "cc-by-4.0",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-samin-yadollahi-26-panoramic-x-ray-tooth",
-      "title": "samin-yadollahi-26/panoramic_x-ray_tooth",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/samin-yadollahi-26/panoramic_x-ray_tooth",
-      "doi": "",
-      "date": "2026-09-05",
-      "description": "Panoramic X-ray Tooth Dataset Description This dataset, curated by Humans in the Loop, features over 500 panoramic dental X-ray images, complete with segmentation masks and annotation files. Designed to support dental research, machine learning model development, and automated dental diagnostics, the dataset showcases a variety of dental conditions and tooth structures. The high-quality segmentation masks, produced through expert human annotation, enhance the… See the full description on the dataset page: https://huggingface.co/datasets/samin-yadollahi-26/panoramic_x-ray_tooth.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "tooth",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-yiz0307-dentalvoice",
-      "title": "YiZ0307/DentalVoice",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/YiZ0307/DentalVoice",
-      "doi": "",
-      "date": "2026-08-27",
-      "description": "DentalVoice: A Chinese Dental Doctor-Patient Dialogue Dataset DentalVoice 是一个中文牙科医患对话数据集。每个病例来自真实口腔门诊记录，先经 RAG 检索临床问诊指南，再由大语言模型扩展为多轮咨询对话脚本，最后可用 TTS 合成语音。数据集覆盖洁牙、根管治疗、牙齿修复、拔牙、儿童牙科等常见场景，对话流程包含主诉询问、病史采集、口腔检查、诊断解释与治疗方案讨论。 本发布包包含 13,861 条匿名化对话脚本、13,824 段合成音频（约 274.5 小时）、牙科问诊知识图谱、GEPA 优化后的患者提示词，以及生成流水线与评测脚本。合作诊所采集的真实录音按伦理审批要求留存在当地，不予发布；发布包中的音频全部为 TTS 合成语音。 Dataset Statistics 指标 数值 对话病例数 13,861 对话轮次总数 162,612 医生轮次 91,918 患者轮次 70,694 平均每例轮次 11.7… See the full description on the dataset page: https://huggingface.co/datasets/YiZ0307/DentalVoice.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-alliecat035-tooth",
-      "title": "Alliecat035/tooth",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/Alliecat035/tooth",
-      "doi": "",
-      "date": "2026-06-24",
-      "description": "",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "tooth",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-by-city-2026",
-      "title": "tresor2k/us-dental-cost-by-city-2026",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/tresor2k/us-dental-cost-by-city-2026",
-      "doi": "",
-      "date": "2026-06-23",
-      "description": "US Dental Cost by City / Metro (2026): withdrawn This dataset no longer contains prices. Do not use earlier copies. It listed an average implant price and a number of dental clinics for 206 U.S. cities. Correction notices October 25, 2026. City implant prices and clinic counts are withdrawn. We have no documented source for either: no collection record, no script and no primary source. They were written in an AI-assisted session and presented as observed prices.… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-cost-by-city-2026.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-procedure-cost-2026",
-      "title": "tresor2k/us-dental-procedure-cost-2026",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/tresor2k/us-dental-procedure-cost-2026",
-      "doi": "",
-      "date": "2026-06-23",
-      "description": "US Dental Procedure Cost by Procedure Type (2026) Estimated national low, average and high prices for eight common dental procedures in the United States. Four more procedures are listed without figures, because their source does not license redistribution. Compiled by the Real Dental Costs Data & Research Team. This is pricing and market research, not medical advice. Correction notices December 23, 2026. Crown, veneer, denture and braces figures are removed from… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-procedure-cost-2026.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-tresor2k-us-dental-cost-index-2026",
-      "title": "tresor2k/us-dental-cost-index-2026",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/tresor2k/us-dental-cost-index-2026",
-      "doi": "",
-      "date": "2026-06-03",
-      "description": "US Dental Cost Index by State (2026) Estimated average price of one complete dental implant in each of the 50 U.S. states and the District of Columbia, with a Restorative Cost Index (100 = national average, $4,507). Compiled by the Real Dental Costs Data & Research Team. This is pricing and market research, not medical advice. Correction notices October 25, 2026. The single-implant figures are an editorial estimate (edition 2026.1), not collected prices. Earlier… See the full description on the dataset page: https://huggingface.co/datasets/tresor2k/us-dental-cost-index-2026.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-emad2001-delr-cephalometric-convnextv2",
-      "title": "emad2001/DeLR-Cephalometric-ConvNeXtV2",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/emad2001/DeLR-Cephalometric-ConvNeXtV2",
-      "doi": "",
-      "date": "2026-04-27",
-      "description": "DeLR – Dual-encoder Landmark Regression A PyTorch implementation of the DeLR (Dual-encoder Landmark Regression) architecture for cephalometric landmark detection, evaluated on three public datasets: Aariz Cephalograms — 1000 images, 29 annotated landmarks (700 / 150 / 150 train/valid/test). CephAdoAdu Dataset — 700 images, 10 landmarks, mixed adolescent + adult cohort (the public release contains the official 400-image training part and 300-image validation part; the 300… See the full description on the dataset page: https://huggingface.co/datasets/emad2001/DeLR-Cephalometric-ConvNeXtV2.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "cephalometric",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-electricsheepafrica-africa-synth-cancer-oral-cancer-head-neck-africa-all",
-      "title": "electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all",
-      "doi": "",
-      "date": "2026-02-22",
-      "description": "Oral Cancer Head Neck Africa | Africa (Electric Sheep Africa metadata inventory) Size category: 1K<n<10K - Formats: csv - Sector: health - Engineered by Electric Sheep Africa TL;DR This dataset is part of the Electric Sheep Africa catalog on Hugging Face. It is indexed for African data discovery with standardized metadata, loading guidance, provenance notes, and analyst-oriented context. What This Dataset Covers Health datasets help researchers… See the full description on the dataset page: https://huggingface.co/datasets/electricsheepafrica/africa-synth-cancer-oral-cancer-head-neck-africa-all.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "oral cancer",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-ttimur-dental-cavity-kg",
-      "title": "TTimur/dental-cavity-kg",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/TTimur/dental-cavity-kg",
-      "doi": "",
-      "date": "2026-02-20",
-      "description": "KyrgyzDentex: Dental Radiograph Dataset from Kyrgyzstan KyrgyzDentex is a dental radiograph dataset from Kyrgyzstan for caries (cavity) detection. To our knowledge, it is the first publicly available annotated dental X-ray dataset from Central Asia. It has 5,224 radiographs of two types: Modality Images Annotated Format Archive Periapical (intraoral, single-tooth region) 3,848 564 BMP lens.zip (1.4 GB) Panoramic (full-arch OPG) 1,376 1,366 JPEG panaram.zip (1.7… See the full description on the dataset page: https://huggingface.co/datasets/TTimur/dental-cavity-kg.",
-      "license": "",
-      "access": "Gated",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-praharshita2007-oral-cancer",
-      "title": "Praharshita2007/Oral-Cancer",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/Praharshita2007/Oral-Cancer",
-      "doi": "",
-      "date": "2025-12-14",
-      "description": "",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "oral cancer",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-wildstash-periodontal-reasoning-40k",
-      "title": "Wildstash/periodontal-reasoning-40k",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/Wildstash/periodontal-reasoning-40k",
-      "doi": "",
-      "date": "2025-10-18",
-      "description": "Periodontal-Reasoning-40k 40,000 periodontal clinical reasoning examples for off-policy RLHF (KTO/DPO). Schema prompt: instruction or question completion: model response label: {+1, -1} preference label Example {\"prompt\": \"A patient's plaque score was 35% at baseline and 1% at follow-up. Determine whether the improvement is favourable according to BSP criteria (≤20% plaque or ≥50% reduction).\", \"completion\": \"The improvement is favourable.\"… See the full description on the dataset page: https://huggingface.co/datasets/Wildstash/periodontal-reasoning-40k.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "periodontal",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-docty-oral-cancer",
-      "title": "Docty/Oral-Cancer",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/Docty/Oral-Cancer",
-      "doi": "",
-      "date": "2024-11-24",
-      "description": "",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "oral cancer",
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-27"
-    },
-    {
       "id": "zenodo-10-5281-zenodo-25558542",
       "title": "Three-dimensional gait biomechanics dataset of patients with Charcot-Marie-Tooth disease (CMT)",
       "source": "Zenodo",
@@ -1316,38 +1444,6 @@
       "query": "temporomandibular",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-26"
-    },
-    {
-      "id": "zenodo-10-5281-zenodo-25304969",
-      "title": "PROGNOSTICATION OF PROSTHODONTIC TREATMENT OUTCOMES BASED ON IMPLANT STABILITY DYNAMICS AND MARGINAL BONE LEVEL CHANGES UNDER EARLY FUNCTIONAL LOADING",
-      "source": "Zenodo",
-      "url": "https://zenodo.org/records/25304969",
-      "doi": "10.5281/zenodo.25304969",
-      "date": "2026-12-16",
-      "description": "Accurate prognostication of prosthodontic treatment outcomes under early functional loading requires integrating quantitative implant stability trajectories with early marginal bone level (MBL) remodeling thresholds. While insertion torque value (ITV >=30–35 Ncm) and implant stability quotient (ISQ >=65–70) guide initial loading eligibility, single baseline measurements show limited standalone predictive accuracy (ROC AUC ~0.506) compared with serial resonance frequency analysis (RFA) across the 20- to 60-day remodeling dip. Concurrently, early MBL—particularly thresholds >0.44–0.50 mm within the first 6 months post-loading—serves as a critical predictor of progressive peri-implantitis and long-term prosthetic survival. Synthesizing 15 peer-reviewed clinical studies, systematic reviews, and meta-analyses, this review outlines a multiparametric prognostic model combining serial ISQ dynamics, early radiographic MBL changes, CBCT bone density, keratinized tissue width, and platform-switch",
-      "license": "cc-by-4.0",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "CBCT",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-25"
-    },
-    {
-      "id": "zenodo-10-5281-zenodo-25291402",
-      "title": "EARLY PROSTHETIC LOADING OF CALCIUM-INCORPORATED NANOSTRUCTURED (XPEED) VERSUS SANDBLASTED ACID-ETCHED (SLA) DENTAL IMPLANTS WITHIN A BONE QUALITY–ADAPTED PROTOCOL FOR THE PREVENTION OF PERI-IMPLANT DISEASE: A COMPARATIV",
-      "source": "Zenodo",
-      "url": "https://zenodo.org/records/25291402",
-      "doi": "10.5281/zenodo.25291402",
-      "date": "2026-12-16",
-      "description": "Background. Bioactive implant surfaces may allow earlier prosthetic loading, but shorter protocols must not raise the risk of peri-implant disease or implant failure. Clinical data on calcium-incorporated nanostructured (XPEED) surfaces remain limited. Aim. To compare the time to clinical–radiological readiness for prosthetic loading of XPEED and sandblasted acid-etched (SLA) implants placed under a protocol adapted to bone quality (D1–D4), and to propose a clinical algorithm for preventing peri-implant complications. Materials and methods. In this comparative clinical observational study, 30 patients were allocated to two groups of 15: SLA implants (group I) and XPEED implants (group II). Bone quality was classified as D1–D4, and implant macrogeometry and osteotomy were adapted to it. Monitoring included plaque, bleeding on probing (BOP), probing depth (PD), suppuration, mobility, standardised periapical radiographs and, where clinically indicated, cone-beam computed tomography (CBCT)",
-      "license": "cc-by-4.0",
-      "access": "See original record",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "CBCT",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25"
     },
     {
       "id": "zenodo-10-5281-zenodo-25541418",
@@ -2531,22 +2627,6 @@
       "status": "unverified",
       "query": "dental",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-12"
-    },
-    {
-      "id": "hugging-face-huggingface-co-datasets-oralsurgery-dental-implant-surgery-sample",
-      "title": "OralSurgery/dental-implant-surgery-sample",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/datasets/OralSurgery/dental-implant-surgery-sample",
-      "doi": "",
-      "date": "2026-08-07",
-      "description": "Dental Implant Surgery — Multimodal Annotated Video (Full-Mouth Three-Camera Sample) A public preview of one complete full-mouth implant rehabilitation — both jaws in a single session, six implants in the maxilla and six in the mandible with multi-unit abutments — recorded by three synchronised cameras in a working operating room, with the surgeons' own words aligned to the picture and every keyframe annotated across six layers (L0–L5). This repository is a showcase slice of… See the full description on the dataset page: https://huggingface.co/datasets/OralSurgery/dental-implant-surgery-sample.",
-      "license": "",
-      "access": "See dataset card",
-      "source_type": "dataset",
-      "status": "unverified",
-      "query": "dental",
-      "first_seen": "2026-10-19",
       "last_seen": "2026-12-12"
     },
     {
@@ -6710,7 +6790,7 @@
       "last_seen": "2026-10-19"
     }
   ],
-  "total_records": 417,
-  "new_this_scan": 1,
+  "total_records": 422,
+  "new_this_scan": 5,
   "note": "Automatically discovered public metadata only. Every record is unverified; Europe PMC records are publication leads, not confirmed datasets. Sources may fail or be rate-limited. Not an exhaustive index."
 }
